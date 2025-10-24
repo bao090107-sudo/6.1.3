@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <title>Mẫu CV Cá Nhân</title>
+</head>    
+<style>
+        /* CSS cơ bản để định hình bố cục theo yêu cầu */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .khung-cv {
+            display: flex; /* Bật Flexbox để tạo bố cục hai cột */
+            max-width: 1200px; /* Chiều rộng tối đa của CV */
+            border: 1px solid #ccc; /* Đường viền để dễ hình dung */
+        }
+
+        .cot-trai {
+            width: 40%; /* Cột trái chiếm 40% */
+            background-color:brown; /* Màu nền nhẹ cho cột trái */
+            padding: 20px;
+            box-sizing: border-box; /* Đảm bảo padding không làm tăng chiều rộng */
+            color: #ccc;
+        }
+
+        .cot-phai {
+            width: 60%; /* Cột phải chiếm 60% */
+            padding: 20px;
+            box-sizing: border-box;
+            background-color:#ccc;
+        }
+
+        /* Định dạng cho các phần tử con */
+        .anh-dai-dien {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Làm tròn ảnh đại diện */
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 20px; /* Căn giữa ảnh */
+            border: 3px solid black;
+        }
+
+        .tieu-de-phan {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        .kinh-nghiem-lam-viec h4 {
+            margin-bottom: 5px;
+        }
+</style>
+<body>
+
+    <div class="khung-cv">
+        <div class="cot-trai">
+            
+            <section class="thong-tin-co-ban">
+                <img src="./cv.jpg" alt="Ảnh đại diện" class="anh-dai-dien">
+                
+                <div id="thong-tin-ca-nhan">
+                    <h2 class="tieu-de-phan">Thông tin cá nhân</h2>
+                    <p><strong>Điện thoại:</strong> 0336547742</p>
+                    <p><strong>Email:</strong> bao090107@gmail.com</p>
+                    <p><strong>Địa chỉ:</strong> 47/19 Nguyễn Thị Tần, phường Rạch Ông, Tp. Hồ Chí Minh</p>
+                </div>
+            </section>
+            <section class="ky-nang">
+                <h2 class="tieu-de-phan">Kỹ năng</h2>
+                <ul>
+                    <li>HTML & CSS (Lập trình Web)</li>
+                    <li>Javascript</li>
+                    <li>Sáng tạo</li>
+                    <li>Làm việc nhóm</li>
+                </ul>
+            </section>
+            <section class="so-thich">
+                <h2 class="tieu-de-phan">Sở thích</h2>
+                <ul>
+                    <li>Đọc sách</li>
+                    <li>Chụp ảnh</li>
+                    <li>Du lịch</li>
+                </ul>
+            </section>
+        </div>
+        <div class="cot-phai">
+            <header class="thong-tin-chung">
+                <h1>ĐỖ DUY BẢO</h1>
+                <p class="vi-tri-lam-viec">Chuyên viên Phát triển Web</p>
+                <hr>
+            </header>
+            <section class="gioi-thieu">
+                <h2 class="tieu-de-phan">Giới thiệu sơ bản thân</h2>
+                <p>Là một lập trình viên web trẻ, năng động, có đam mê với công nghệ. Luôn tìm kiếm cơ hội để áp dụng kỹ năng và sự sáng tạo vào các dự án thực tế, mang lại giá trị cho công ty và khách hàng. Tinh thần học hỏi cao, sẵn sàng đón nhận thách thức.</p>
+            </section>
+            <section class="chung-chi">
+                <h2 class="tieu-de-phan">Chứng chỉ</h2>
+                <ul>
+                    <li>Tốt nghiệp THPT loại xuất sắc.</li>
+                    <li>Chứng chỉ Tiếng Anh Quốc tế (IELTS 4.0, 2023)</li>
+                </ul>
+            </section>
+
+            <section class="kinh-nghiem-lam-viec">
+                <h2 class="tieu-de-phan">Kinh nghiệm làm việc</h2>
+
+                <div class="kinh-nghiem-muc">
+                    <h4>Sinh viên ngành Sư phạm Tin học trường Đại học Sư phạm TP. Hồ Chí Minh</h4>
+                    <ul>
+                        <li>Cùng nhóm tìm hiểu và phát triển các tính năng cơ bản, hỗ trợ người dùng trên các ứng dụng web.</li>
+                        <li>Thiết kế, tạo lập những ứng dụng web cơ bản. Tạo tiền đề cho các dự án lớn trong tương lai. </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+</body>
+</html>
